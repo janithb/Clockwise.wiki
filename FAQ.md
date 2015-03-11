@@ -1,10 +1,10 @@
 # Frequently Ask Questions:
 
 ###1. Why is really an another Java scheduler?
-   When I am developing a audit4j we had requirements to schedule jobs and it should have cron like scheduling. We have thought about quartz and it is not lightweight to integrate with audit4j framework. Then we looking for the cron4j then it causes the licensing issues. 
+   When I am developing a audit4j, we had requirements to schedule jobs and it should have cron like scheduling. We have thought about quartz and it is not lightweight to integrate with audit4j framework. Then we looking for the cron4j then it causes the licensing issues.
 
 ###2. Is it really re-inventing the wheel?
-   We tough to develop the audit4j without re-deloping the the wheel and any licensing violations. After several surveys Spring scheduling implementations adopted.
+   We tough to develop the audit4j without re-inventing the the wheel and without any licensing violations. After several surveys Spring scheduling implementations adopted as a base.
 
 
 ###3. When do I use Clockwise?
